@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("interveiw system")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7a8e9deebf9d3377a6aa0b4b3a919bba45ce46a")]
 [assembly: System.Reflection.AssemblyProductAttribute("interveiw system")]
 [assembly: System.Reflection.AssemblyTitleAttribute("interveiw system")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
